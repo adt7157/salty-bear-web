@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salty Bear | 공식 캐릭터 페이지</title>
+    <style>
+        /* [폰트 및 전체 테마] */
+        @import url('https://fonts.googleapis.com/css2?family=Nanum+Round&display=swap');
+        
+        body {
+            font-family: 'Nanum Round', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fff9f0; /* 따뜻한 아이보리 배경 */
+            color: #acb8fc;
+        
+        }
+
+        /* [상단 헤더 - 로고 구역] */
+        header {
+            background-color: #ffffff;
+            padding: 50px 20px;
+            text-align: center;
+            border-bottom: 3px dashed #ffcfd2;
+        }
+
+        .main-logo {
+            width: 160px; /* 로고 크기 */
+            margin-bottom: 15px;
+            /* [이미지 입력처 1] 아래 src에 로고 파일명을 넣으세요 */
+            /* 예: src="salty_face.png" */
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            color: #acb8fc;
+            margin: 0;
+            letter-spacing: 2px;
+        }
+
+        /* [메인 컨테이너] */
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 50px 20px;
+        }
+
+        /* [캐릭터 메인 비주얼] */
+        .hero-section {
+            background: #acb8fc;
+            padding: 40px;
+            border-radius: 40px;
+            box-shadow: 0 15px 30px rgba(255, 138, 144, 0.1);
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .hero-img {
+            width: 100%;
+            max-width: 500px;
+            border-radius: 30px;
+            margin-bottom: 30px;
+            /* 예: src="salty_full_body.jpg" */
+        }
+
+        .hero-text {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            color: #fcfcfc;
+        }
+
+        /* [특징 섹션 - 둥근 카드 형태] */
+        .point-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 60px;
+        }
+
+        .point-card {
+            background: #ffe5e7;
+            padding: 30px;
+            border-radius: 30px;
+            text-align: center;
+        }
+
+        .point-card h3 {
+            color: #ff6b74;
+            margin-top: 0;
+        }
+
+        /* [굿즈 표 - 깔끔한 스타일] */
+        .goods-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0 10px;
+        }
+
+        .goods-table tr {
+            background: white;
+            transition: 0.3s;
+        }
+
+        .goods-table tr:hover {
+            transform: scale(1.02);
+        }
+
+        .goods-table td {
+            padding: 20px;
+            border-radius: 20px;
+        }
+
+        .goods-thumb {
+            width: 80px;
+            height: 80px;
+            border-radius: 15px;
+            object-fit: cover;
+            /* [이미지 입력처 3] 표 안의 굿즈 이미지들 */
+        }
+
+        /* [하단 푸터] */
+        footer {
+            background-color: #acb8fc;
+            padding: 40px;
+            text-align: center;
+            color: white;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="배너.jpeg" alt="Salty Bear Logo" class="main-logo">
+        <h1>SALTY BEAR</h1>
+        <p>짭짤하고 달콤한 행복을 주는 곰돌이</p>
+    </header>
+
+    <div class="container">
+        
+        <section class="hero-section">
+            <img src="salty1.jpeg" alt="Salty Bear Main" class="hero-img">
+            <div class="hero-text">
+                <b>
+                "안녕! 나는 **Salty Bear**야!<br>
+                어릴적에 하도 꼬리를 부둥켜 안고 살아서 꼬리가 길어졌어.<br>
+                무척이나 짠내나는 내 이야기 들어볼래?"
+                </b>
+            </div>
+        </section>
+
+        <div class="point-grid">
+            <div class="point-card">
+                <h3>🎀 salty</h3>
+                <p>너의 짠내는 완벽한 레시피야.</p>
+            </div>
+            <div class="point-card">
+                <h3>🍪 ramel</h3>
+                <p>때로는 주변을 둘러봐 아름다운게 보일거야.</p>
+            </div>
+        </div>
+
+        <h2 style="text-align: center; color: #acb8fc; margin-bottom: 30px;">Salty Bear Goods</h2>
+        <table class="goods-table">
+            <tr>
+                <td width="100"><img src="인형.png" alt="인형" class="goods-thumb"></td>
+                <td><strong>솔티 모찌 인형</strong><br><small>한 번 만지면 멈출 수 없어요!</small></td>
+                <td style="color: #f5c6b7;">Sold Out</td>
+            </tr>
+            <tr>
+                <td><img src="키링.MP4" alt="키링" class="goods-thumb"></td>
+                <td><strong>솔티 행운 키링</strong><br><small>가방에 쏙 들어가는 단짝 친구</small></td>
+                <td style="color: #f5c6b7;">Ready</td>
+            </tr>
+        </table>
+
+    </div>
+
+    <footer>
+        <p>DESIGNED BY BIN PICTURE | &copy; 2026 SALTY BEAR</p>
+    </footer>
+
+</body>
+</html>
